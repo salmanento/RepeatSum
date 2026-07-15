@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+venv/
+.conda/
+
+# OS files
+.DS_Store
+
+# Generated outputs (example run results)
+results/
+*.csv
+*.bed
+*.bed.sorted
+*.fai
+
+# Large input data (users provide their own)
+*.fasta
+*.fa
+*.fna
+*.out
+!example/*.fasta
+!example/*.out
